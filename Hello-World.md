@@ -6,4 +6,4 @@ Before we begin, you will need to have the Rust programming language installed o
 
 The first thing we will do is create a new Rust project. Open up a terminal and type the following command:
 
- cargo new hello_world'''
+'''cargo new hello_world'''
