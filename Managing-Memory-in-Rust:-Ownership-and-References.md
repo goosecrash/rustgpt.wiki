@@ -8,7 +8,7 @@ Here's an example of ownership in action:
 fn main() {
     let x = String::from("hello");
     let y = x;
-'''
+
     println!("x: {}", x);
 }
 '''
