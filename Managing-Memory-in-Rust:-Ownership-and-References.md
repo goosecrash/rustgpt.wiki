@@ -5,7 +5,6 @@ In Rust, every value has an owner and there can only be one owner at a time. Whe
 Here's an example of ownership in action:
 
 ````
-```
 fn main() {
     let x = String::from("hello");
     let y = x;
@@ -13,5 +12,4 @@ fn main() {
     println!("x: {}", x);
 }
 
-```
 ````
