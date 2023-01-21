@@ -18,13 +18,12 @@ This code will not compile because we are trying to use x after it has been move
 
 To fix this, we can use a reference:
 
-''''
+````
 fn main() {
     let x = String::from("hello");
-    let y = &x;
+    let y = x;
 
     println!("x: {}", x);
-    println!("y: {}", y);
 }
 
-''''
+````
