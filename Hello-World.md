@@ -7,7 +7,8 @@ Before we begin, you will need to have the Rust programming language installed o
 The first thing we will do is create a new Rust project. Open up a terminal and type the following command:
 
 ```
-Look! You can see my backticks.
+cargo new hello_world
+
 ```
 
 
@@ -16,15 +17,23 @@ you can find all the code in the code repository of this github page!
 This will create a new directory called hello_world with the basic structure of a Rust project. Inside the src directory, you will find a file called main.rs. This is where we will write our code.
 
 Here is a simple "Hello, World!" program in Rust:
-
-''' fn main() {
+```
+fn main() {
     println!("Hello, World!");
-} '''
+}
+
+
+```
+
+
 
 The main function is the entry point of our program. The println! macro is used to print a string to the console. The exclamation mark indicates that this is a macro and not a function.
 
 To run the program, go back to the terminal and navigate to the hello_world directory. Then type the following command:
+```
 cargo run
+
+```
 
 This will compile and run our program. You should see the output "Hello, World!" in the console.
 
