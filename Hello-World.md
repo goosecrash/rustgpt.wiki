@@ -9,3 +9,11 @@ The first thing we will do is create a new Rust project. Open up a terminal and 
 ''''''
 
 you can find all the code in the code repository of this github page!
+
+This will create a new directory called hello_world with the basic structure of a Rust project. Inside the src directory, you will find a file called main.rs. This is where we will write our code.
+
+Here is a simple "Hello, World!" program in Rust:
+
+''' fn main() {
+    println!("Hello, World!");
+} '''
