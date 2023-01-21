@@ -13,3 +13,18 @@ fn main() {
 }
 
 ````
+
+This code will not compile because we are trying to use x after it has been moved to y. This is because the ownership of the memory allocated for the string "hello" has been transferred from x to y.
+
+To fix this, we can use a reference:
+
+''''
+fn main() {
+    let x = String::from("hello");
+    let y = &x;
+
+    println!("x: {}", x);
+    println!("y: {}", y);
+}
+
+''''
