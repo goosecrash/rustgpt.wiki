@@ -6,7 +6,9 @@ Before we begin, you will need to have the Rust programming language installed o
 
 The first thing we will do is create a new Rust project. Open up a terminal and type the following command:
 
-''''''
+'''
+e
+'''
 
 you can find all the code in the code repository of this github page!
 
