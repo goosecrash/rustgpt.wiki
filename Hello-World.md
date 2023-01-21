@@ -5,10 +5,11 @@ Rust is a systems programming language that runs blazingly fast, prevents segfau
 Before we begin, you will need to have the Rust programming language installed on your machine. You can download it from the official website at https://www.rust-lang.org/tools/install.
 
 The first thing we will do is create a new Rust project. Open up a terminal and type the following command:
-
-'''
- e
-'''
+````
+```
+Look! You can see my backticks.
+```
+````
 
 you can find all the code in the code repository of this github page!
 
