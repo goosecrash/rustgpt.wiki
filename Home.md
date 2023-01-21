@@ -1,1 +1,4 @@
 RustGPT is a course designed to teach the Rust programming language using the ChatGPT language model. The course covers the basics of Rust programming, including syntax, data types, control flow, and more advanced topics such as ownership and borrowing. The course will also demonstrate how to use the ChatGPT model to create Rust programs that can understand and generate natural language text. The course will be hands-on, with many practical exercises and projects that will help students gain a solid understanding of Rust and its capabilities.
+
+my name is goosecrash, but people call me goose, I created this course as a way to demonstrate the power of the rust programming language,
+as well as learning rust along the way, this wiki along with the code in the repository is free for anyone to use, most of the lessons will be created using Chatgpt, with human edits
