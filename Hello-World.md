@@ -17,3 +17,12 @@ Here is a simple "Hello, World!" program in Rust:
 ''' fn main() {
     println!("Hello, World!");
 } '''
+
+The main function is the entry point of our program. The println! macro is used to print a string to the console. The exclamation mark indicates that this is a macro and not a function.
+
+To run the program, go back to the terminal and navigate to the hello_world directory. Then type the following command:
+cargo run
+
+This will compile and run our program. You should see the output "Hello, World!" in the console.
+
+That's it! You've just written your first program in Rust. Of course, this is just the beginning. Rust has many powerful features such as ownership, borrowing, and lifetimes that make it a safe and efficient language for systems programming. We encourage you to explore the language further and build something amazing with it.
